@@ -15,9 +15,9 @@ Checklists interactivos en Markdown, pesos oficiales por dominio y **guías de t
 | Ruta | Códigos Activos / 2027 | Fechas Clave de Transición | Checklist |
 | :--- | :--- | :--- | :--- |
 | **AWS** | `CLF-C02`, `AIF-C01`, `SAA-C03`, `DVA-C03`, `SAP-C03`, `MLA-C02`, `SCS-C03`, `DOP-C02` | `SAP-C02 → SAP-C03`, `DVA-C02 → DVA-C03`, `MLA-C01 → MLA-C02`, `ANS-C01` retirado | [aws-2027-transitions.md](./checklists/aws-2027-transitions.md) |
-| **CompTIA** | `SY0-701`, `SY0-801`, `CY0-001` (SecAI+), `N10-009` | `SY0-801` lanzado nov 2026 (`SY0-701` retira mediados 2027); `CY0-001` feb 2026 | [comptia-sy0-801-and-secai-plus.md](./checklists/comptia-sy0-801-and-secai-plus.md) |
+| **CompTIA** | `SY0-701`, `SY0-801`, `CY0-001` (SecAI+), `AT0-001` (AutoOps+), `N10-009` | `SY0-801` lanzado nov 2026 (`SY0-701` retira mediados 2027); `CY0-001` y `AT0-001` (V1) activos | [comptia-sy0-801-and-secai-plus.md](./checklists/comptia-sy0-801-and-secai-plus.md) |
 | **ISC2** | `CISSP` (Outline 2027), `SSCP`, `CC` (Outline sep 2026) | **Refresh CISSP vigente 15 abr 2027** (Dominio 1 renombrado + pesos nivelados); formato CAT real | [cissp-2027-outline-tracker.md](./checklists/cissp-2027-outline-tracker.md) |
-| **Microsoft Azure** | `AZ-900`, `AZ-104`, `SC-900`, `SC-500`, `AI-901` | `AZ-500` retirado 31 ago 2026 → **`SC-500`**; `AI-900` retirado 30 jun 2026 → **`AI-901`** | [azure-2026-2027-roadmap.md](./checklists/azure-2026-2027-roadmap.md) |
+| **Microsoft Azure** | `AZ-900`, `AZ-104`, `AI-901` (`AI901`), `SC-900` (`SC900`), `SC-500` | `AI-900 → AI-901` (Microsoft Foundry) y `SC-900` activos (300 preg. c/u EN); `AZ-500 → SC-500` | [azure-2026-2027-roadmap.md](./checklists/azure-2026-2027-roadmap.md) |
 
 ---
 

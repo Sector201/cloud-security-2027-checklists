@@ -22,6 +22,14 @@
 - [ ] **Compliance, Privacy & Third-Party AI Risk:** Vendor AI assessment, PII redaction, red-teaming generative AI
 - Practice: [CY0-001 Simulator (EN)](https://sector201.com/en/comptia/cy0-001)
 
-## 4. Official Sources
+## 4. CompTIA AutoOps+ (AT0-001 / AT0001) — IT Automation Checklist (V1)
+- [ ] **Automation Concepts and Infrastructure (29%):** Declarative vs imperative IaC (Terraform, Ansible), idempotency, drift detection, immutable infrastructure, version control & GitOps
+- [ ] **Orchestration and Integration (25%):** CI/CD pipelines, REST/GraphQL APIs, webhooks, event-driven automation, message queues, container & workflow orchestration
+- [ ] **Operations and Monitoring (24%):** OpenTelemetry (logs, metrics, traces), SLO/SLI/error budgets, automated remediation/self-healing runbooks, ChatOps, synthetic monitoring
+- [ ] **Security, Governance, and Compliance (22%):** Secrets management (vaults, short-lived OIDC tokens), policy-as-code (OPA), least-privilege automation service accounts, audit logging & change approval gates
+- Practice (300 Qs + 240 Flashcards, Free): [AT0-001 Simulator (EN)](https://sector201.com/en/comptia/at0-001)
+
+## 5. Official Sources
 - CompTIA Security+: https://www.comptia.org/certifications/security
 - CompTIA SecAI+: https://www.comptia.org/certifications/secai
+- CompTIA AutoOps+: https://www.comptia.org/en/certifications/autoops/
