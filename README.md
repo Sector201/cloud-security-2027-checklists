@@ -6,7 +6,7 @@
 
 > **Lee esta guía en Español:** [README.es.md](./README.es.md)
 
-Open-source, interactive Markdown study checklists, official domain weight trackers, and **2026–2027 exam transition guides** for **AWS, Microsoft Azure, CompTIA, and ISC2** — maintained by **[Sector201](https://sector201.com/)** (*100% free, no-signup, anti-dump practice exams & FSRS flashcards*).
+Open-source, interactive Markdown study checklists, official domain weight trackers, and **2026–2027 exam transition guides** for **AWS, Microsoft Azure, CompTIA, ISC2, ISACA, PeopleCert (ITIL 5), and PMI (PMP)** — maintained by **[Sector201](https://sector201.com/)** (*100% free, no-signup, anti-dump practice exams & FSRS flashcards*).
 
 ---
 
@@ -18,6 +18,9 @@ Open-source, interactive Markdown study checklists, official domain weight track
 | **CompTIA** | `SY0-701`, `SY0-801`, `CY0-001` (SecAI+), `AT0-001` (AutoOps+), `N10-009` | `SY0-801` launched Nov 2026 (`SY0-701` retires mid-2027); `CY0-001` & `AT0-001` (V1) live | [comptia-sy0-801-and-secai-plus.md](./checklists/comptia-sy0-801-and-secai-plus.md) |
 | **ISC2** | `CISSP` (2027 Outline), `SSCP`, `CC` (Sep 2026 Outline) | **CISSP refresh effective April 15, 2027** (Domain 1 renamed + flattened weights); Real CAT format | [cissp-2027-outline-tracker.md](./checklists/cissp-2027-outline-tracker.md) |
 | **Microsoft Azure** | `AZ-900`, `AZ-104`, `AI-901` (`AI901`), `SC-900` (`SC900`), `SC-500` | `AI-900 → AI-901` (Microsoft Foundry) & `SC-900` live (300 Qs each); `AZ-500 → SC-500` | [azure-2026-2027-roadmap.md](./checklists/azure-2026-2027-roadmap.md) |
+| **PMI** | `PMP` (July 2026 ECO & PMBOK 8th Ed.) | **July 2026 ECO active** (Process 41% / People 33% / Business 26%); 5 full 180-Q exams (900 Qs) live | [pmi-pmp-2026-eco.md](./checklists/pmi-pmp-2026-eco.md) |
+| **ISACA** | `CISA` (2024–2029 ECO), `CISM` (Nov 2026 Update) | **CISM Job Practice Update effective Nov 3, 2026** (18/20/33/29%); 1,500 free Qs live | [isaca-cisa-and-cism-2026.md](./checklists/isaca-cisa-and-cism-2026.md) |
+| **PeopleCert** | `ITIL-5` (`ITIL 5` / Version 5 Foundation) | **ITIL Version 5 live** (DPSM, IVS, Unified Lifecycle, AI 6C Model); 200 Qs + 200 flashcards | [peoplecert-itil-5-foundation.md](./checklists/peoplecert-itil-5-foundation.md) |
 
 ---
 
